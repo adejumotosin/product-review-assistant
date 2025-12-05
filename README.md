@@ -14,7 +14,7 @@ An AI-powered web application that generates comprehensive product reviews using
 
 ## 🚀 Live Demo
 
-[Try it on Streamlit Cloud](your-app-url-here)
+[Try it on Streamlit Cloud](https://share.streamlit.io/-/auth/app?redirect_uri=https%3A%2F%2Fappuct-review-assistant-pelzzpoctukvwfi36gp8gq.streamlit.app%2F)
 
 ## 🛠️ Tech Stack
 
